@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.db
+reports_output/
+.pytest_cache/
+.git/
